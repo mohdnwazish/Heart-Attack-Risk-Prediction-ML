@@ -54,12 +54,9 @@ python app.py
 
 ## Screenshots
 
-<img width="1903" height="862" alt="Screenshot 2026-06-18 015143" src="https://github.com/user-attachments/assets/12556587-0367-4e30-8912-edb28c9948a7" />
-<img width="1897" height="867" alt="Screenshot 2026-02-02 171411" src="https://github.com/user-attachments/assets/33b251b2-c00b-4f56-b56e-7126425ca68d" />
-<img width="1902" height="869" alt="Screenshot 2026-02-02 171231" src="https://github.com/user-attachments/assets/a13d855e-5124-45ca-8336-56fb60327163" />
-
-
-
+<img width="1903" height="862" alt="Screenshot 2026-06-18 015143" src="https://github.com/user-attachments/assets/629c8846-695b-48f1-b8a3-355b2f7e8bf2" />
+<img width="1897" height="867" alt="Screenshot 2026-02-02 171411" src="https://github.com/user-attachments/assets/47544c07-184e-432c-a89f-41ba2ed9e1d4" />
+<img width="1902" height="869" alt="Screenshot 2026-02-02 171231" src="https://github.com/user-attachments/assets/302fcb48-7ed6-4dc9-8ff2-b4d7156ce68f" />
 
 ## Future Improvements
 
